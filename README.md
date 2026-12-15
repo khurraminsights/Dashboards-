@@ -1,6 +1,8 @@
-# Dashboards
+# Dashboard gallery · Excel, Power BI and Google Sheets
 
-# Global Terrorism Analysis (1970–2017)
+Start with [bank churn](https://github.com/khurraminsights/Customer-Churn-Analysis-Report), [retail sales](https://github.com/khurraminsights/X-Mart-Sales-Dashboard-) or [call centre performance](https://github.com/khurraminsights/Call-Centre-Data-Analysis-Dashboard-). The gallery below lets you review report layouts without installing desktop software.
+
+[Portfolio](https://khurraminsights.github.io/Portfolio-/) · [Project index](https://github.com/khurraminsights/Portfolio-)
 
 ![Global terrorism Analysis Dashboard](https://github.com/user-attachments/assets/d2af9fb0-1d3c-40f0-a115-50e6fa733873)
 
@@ -38,7 +40,7 @@ Counterterrorism must focus on:
 
 --- 
 
-# X Mart Sales Dashboard
+## X Mart Sales Dashboard
 
 ![x mart sales dashboard](https://github.com/user-attachments/assets/fb6af5be-625e-41c7-b53f-56582b575aff)
 
@@ -46,7 +48,7 @@ X‑Mart achieved ₹99M in sales over a three‑year period, delivering ₹23M 
 
 ---
 
-# Financial Sales Analysis
+## Financial Sales Analysis
 
 ![Financial Sales Analysis](https://github.com/user-attachments/assets/7d1f0356-4e6b-4626-ad9f-16852e460c94)
 
@@ -55,7 +57,7 @@ The Financial Sales Analysis Report covering 2012–2014 shows total gross sales
 
 ---
 
-# Electronics Sales Analytics Dashboard 
+## Electronics Sales Analytics Dashboard 
 
 ![Electronic Sales Dashboard](https://github.com/user-attachments/assets/0fedb273-5131-4c3c-b03c-ac5dbb0aa110)
 
@@ -63,7 +65,7 @@ The Electronics Sales Analytics Dashboard shows total revenue distributed across
 
 ---
 
-#  Ecommerce Sales Analysis Dashboard
+##  Ecommerce Sales Analysis Dashboard
 
 ![ECOMMERCE SALES ANALYSIS](https://github.com/user-attachments/assets/909c6f4a-55c6-492a-a5dc-be41b531ddff)
 
@@ -71,7 +73,7 @@ The Ecommerce Sales Analysis Dashboard for 2022 reports total sales of $484.25K,
 
 ---
 
-#  Data Professional Survey Breakdown
+##  Data Professional Survey Breakdown
 
 ![Data Professionals Survey Breakdown](https://github.com/user-attachments/assets/a4528e64-42d5-4a81-8f77-b890ec48ea5c)
 
@@ -79,7 +81,7 @@ The Data Professional Survey Breakdown reveals insights from 630 respondents, av
 
 ---
 
-# Customer Churn Analysis Report
+## Customer Churn Analysis Report
 
 ![Customer Churn Analysis Insights and Recommendations](https://github.com/user-attachments/assets/3055317b-0335-43fd-b60d-601d80f70503)
 
@@ -88,7 +90,7 @@ The Customer Churn Analysis Report covers 2,037 customers, all classified as chu
 
 ---
 
-# Orderly Sales Performance Dashboard in Google Sheet 
+## Orderly Sales Performance Dashboard in Google Sheet 
 
 ![CRM Dahboard in GoogleSheet](https://github.com/user-attachments/assets/a336f772-f765-449a-a3f5-0b679bb082ac)
 
@@ -96,7 +98,7 @@ Orderly Sales Performance shows a win rate of 41.2% with 137 opportunities won, 
 
 ---
 
-# Coffee Sales Dashboard
+## Coffee Sales Dashboard
 
 ![Coffee sales dashboard](https://github.com/user-attachments/assets/194e3f54-28a9-4b31-9d38-91c95bccca7e)
 
@@ -104,7 +106,7 @@ The Coffee Sales Dashboard highlights multi‑year sales trends from 2019 to 202
 
 ---
 
-# Call Centre Data Analysis
+## Call Centre Data Analysis
 
 ![call centre data analysis excel project](https://github.com/user-attachments/assets/71628482-9423-4d5e-a020-2ae1c4a5e251)
 
@@ -112,7 +114,7 @@ The Call Centre Data Analysis shows a total of 1,000 calls handled, with the hig
 
 ---
 
-# Anmol Ecommerce Sales Dashboard
+## Anmol Ecommerce Sales Dashboard
 
 ![BlueTech E-commerce Sales Dashboard](https://github.com/user-attachments/assets/4aa433dc-859e-4496-8374-92c07c572ed0)
 
@@ -120,7 +122,7 @@ The Anmol Ecommerce Sales Dashboard reports total sales of ₹114K, generating �
 
 ---
 
-#  Bike Share Analysis Dashboard 
+##  Bike Share Analysis Dashboard 
 
 ![Bike Share Data Analysis](https://github.com/user-attachments/assets/22541672-4f11-4529-a6d0-9c2a3a176563)
 
@@ -128,7 +130,7 @@ The Bike Share Report for March 2021–2022 shows that members account for 57% o
 
 ---
 
-#  Bhatti Real Estate Analysis Dashboard 
+##  Bhatti Real Estate Analysis Dashboard 
 
 ![Bhatti Property Managment Dashboard](https://github.com/user-attachments/assets/737cf59c-a331-45f4-a5f6-6c4313b1e6f4)
 
@@ -136,7 +138,7 @@ The Property Analysis Report for Bhatti Real Estate covers 21K properties, with 
 
 ---
 
-#  Road Accident Analysis Dashboard 
+##  Road Accident Analysis Dashboard 
 
 ![Road Accident Dashboard Image](https://github.com/user-attachments/assets/5501c3a2-854b-48c2-a917-0251e5205b7c)
 
@@ -144,7 +146,7 @@ The Road Accident Dashboard for 2022 reports 417,883 total casualties, including
 
 ---
 
-#  I‑Point Sales Performance Dashboard 
+##  I‑Point Sales Performance Dashboard 
 
 ![I-POINT PHONE ACCESSORY SALES PERFORMANCE DASHBOARD](https://github.com/user-attachments/assets/37bb10b6-5acb-4f73-be67-f752553b4429)
 
@@ -152,7 +154,7 @@ The I‑Point Sales Performance Dashboard (2011–2014) shows total sales of 2.3
 
 ---
 
-#  Employee Turnover & HR Insights Summary 
+##  Employee Turnover & HR Insights Summary 
 
 ![HR Analytics Dashboard](https://github.com/user-attachments/assets/84a8e898-f8e8-46f4-9fb4-e85e22725693)
 
@@ -168,7 +170,7 @@ Overall, the data points to a concentration of turnover in early‑career, opera
 
 ---
 
-# HR Analytics Dashboard 
+## HR Analytics Dashboard 
 
 ![HR analytics dashboard 2](https://github.com/user-attachments/assets/116eb275-e867-4378-9739-3642c54482f1)
 
@@ -176,7 +178,7 @@ The HR Analytics Dashboard provides a snapshot of workforce demographics, satisf
 
 ---
 
-# HR Summary View dashboard 
+## HR Summary View dashboard 
 
 ![HealthCare Dashboard](https://github.com/user-attachments/assets/3dfb3f2c-ae32-41ab-aa54-f40e2cab2cd9)
 
@@ -184,7 +186,7 @@ The Summary View dashboard highlights patient wait list trends across specialtie
 
 ---
 
-# Grocery-Store Sales Performance Dashboard
+## Grocery-Store Sales Performance Dashboard
 
 ![Grocery-Store-Performance-Dashboard-Analysis-Report](https://github.com/user-attachments/assets/08647a80-ca3c-4c95-9cbe-de840d71f86d)
 
